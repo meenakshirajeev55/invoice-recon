@@ -1,0 +1,31 @@
+PO_Number,PO_Date,Vendor_ID,Vendor_Name,Project,Item,Unit,PO_Qty,PO_Unit_Price,PO_Amount
+PO-26032,2026-05-08,V108,Ridgeline Equipment Rental,DEN-North Ring,Mini Excavator Rental,day,10,413.52,4135.2
+PO-26066,2026-08-17,V102,Front Range Fiber Co.,Lakewood Backbone,288ct Fiber Cable,ft,6554,2.1,13763.4
+PO-26108,2026-10-18,V102,Front Range Fiber Co.,Lakewood Backbone,144ct Fiber Cable,ft,8112,1.43,11600.16
+PO-26111,2026-05-26,V104,Mile High Directional Drilling,Littleton FTTH Ph1,Directional Bore,ft,4746,12.88,61128.48
+PO-26145,2026-05-17,V104,Mile High Directional Drilling,Lakewood Backbone,Directional Bore,ft,3975,11.1,44122.5
+PO-26165,2026-08-12,V104,Mile High Directional Drilling,Lakewood Backbone,Directional Bore,ft,7753,10.84,84042.52
+PO-26172,2026-03-22,V103,Peak Handhole & Vault,Lakewood Backbone,24x36 Vault,ea,19,572.58,10879.02
+PO-26183,2026-09-15,V108,Ridgeline Equipment Rental,Lakewood Backbone,Mini Excavator Rental,day,6,426.17,2557.02
+PO-26203,2026-03-23,V103,Peak Handhole & Vault,Littleton FTTH Ph1,24x36 Vault,ea,89,614.71,54709.19
+PO-26219,2026-08-10,V105,Red Rocks Splicing Services,Lakewood Backbone,Splice Closure,ea,43,191.12,8218.16
+PO-26234,2026-05-19,V104,Mile High Directional Drilling,Littleton FTTH Ph1,Directional Bore,ft,6538,12.53,81921.14
+PO-26248,2026-04-25,V101,Summit Conduit Supply,Aurora FTTH Ph2,2in HDPE Conduit,ft,9580,1.5,14370.0
+PO-26253,2026-03-10,V101,Summit Conduit Supply,Littleton FTTH Ph1,1.25in HDPE Conduit,ft,3354,0.94,3152.76
+PO-26273,2026-10-17,V107,Clear Creek Restoration,DEN-North Ring,Asphalt Patch,sqft,1857,11.8,21912.6
+PO-26280,2026-01-30,V101,Summit Conduit Supply,DEN-North Ring,1.25in HDPE Conduit,ft,3049,0.91,2774.59
+PO-26289,2026-06-14,V101,Summit Conduit Supply,Littleton FTTH Ph1,1.25in HDPE Conduit,ft,8032,1.17,9397.44
+PO-26325,2026-09-02,V105,Red Rocks Splicing Services,Aurora FTTH Ph2,Fusion Splice,ea,35,21.09,738.15
+PO-26340,2026-08-27,V102,Front Range Fiber Co.,DEN-North Ring,288ct Fiber Cable,ft,7378,2.35,17338.3
+PO-26357,2026-02-16,V103,Peak Handhole & Vault,Littleton FTTH Ph1,17x30 Handhole,ea,107,251.54,26914.78
+PO-26374,2026-06-02,V107,Clear Creek Restoration,Lakewood Backbone,Sod Restoration,sqft,365,2.81,1025.65
+PO-26375,2026-04-04,V108,Ridgeline Equipment Rental,Lakewood Backbone,Mini Excavator Rental,day,6,479.65,2877.9
+PO-26396,2026-06-30,V108,Ridgeline Equipment Rental,Littleton FTTH Ph1,Mini Excavator Rental,day,11,482.79,5310.69
+PO-26403,2026-04-25,V105,Red Rocks Splicing Services,Lakewood Backbone,Fusion Splice,ea,63,27.67,1743.21
+PO-26407,2026-04-14,V103,Peak Handhole & Vault,Lakewood Backbone,24x36 Vault,ea,11,576.95,6346.45
+PO-26422,2026-03-23,V101,Summit Conduit Supply,Littleton FTTH Ph1,1.25in HDPE Conduit,ft,7725,0.96,7416.0
+PO-26433,2026-02-14,V101,Summit Conduit Supply,Lakewood Backbone,1.25in HDPE Conduit,ft,5212,1.18,6150.16
+PO-26435,2026-10-19,V102,Front Range Fiber Co.,Lakewood Backbone,288ct Fiber Cable,ft,9324,2.09,19487.16
+PO-26436,2026-11-01,V102,Front Range Fiber Co.,Aurora FTTH Ph2,144ct Fiber Cable,ft,2289,1.41,3227.49
+PO-26495,2026-04-12,V104,Mile High Directional Drilling,DEN-North Ring,Directional Bore,ft,6579,9.92,65263.68
+PO-26497,2026-10-18,V102,Front Range Fiber Co.,Aurora FTTH Ph2,288ct Fiber Cable,ft,10126,2.41,24403.66

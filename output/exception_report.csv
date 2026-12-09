@@ -1,0 +1,63 @@
+Invoice_Number,Invoice_Date,Vendor_ID,Vendor_Name,PO_Number,Item,Inv_Qty,PO_Qty,Inv_Unit_Price,PO_Unit_Price,Inv_Amount,PO_Amount,Variance,Status
+INV-104-5434-A,2026-10-23,V104,Mile High Directional Drilling,PO-26434,Directional Bore,11247,11247.0,10.65,10.65,119780.55,119780.55,119780.55,Duplicate invoice
+INV-104-5234,2026-06-29,V104,Mile High Directional Drilling,PO-29234,Directional Bore,6538,,12.53,,81921.14,,81921.14,PO not found
+INV-104-5457-A,2026-10-28,V104,Mile High Directional Drilling,PO-26457,Directional Bore,5526,5526.0,10.22,10.22,56475.72,56475.72,56475.72,Duplicate invoice
+INV-102-5061,2026-06-06,V102,Front Range Fiber Co.,PO-26061,288ct Fiber Cable,11472,11472.0,2.4,2.4,27532.8,27532.8,27532.8,Duplicate invoice
+INV-103-5357,2026-03-25,V103,Peak Handhole & Vault,PO-29357,17x30 Handhole,107,,251.54,,26914.78,,26914.78,PO not found
+INV-102-5497,2026-11-14,V102,Front Range Fiber Co.,PO-29497,288ct Fiber Cable,10126,,2.41,,24403.66,,24403.66,PO not found
+INV-103-5383,2026-02-28,V103,Peak Handhole & Vault,PO-26383,24x36 Vault,104,69.0,634.82,634.82,66021.28,43802.58,22218.7,Quantity mismatch
+INV-102-5435,2026-11-24,V102,Front Range Fiber Co.,PO-29435,288ct Fiber Cable,9324,,2.09,,19487.16,,19487.16,PO not found
+INV-102-5340,2026-10-04,V102,Front Range Fiber Co.,PO-29340,288ct Fiber Cable,7378,,2.35,,17338.3,,17338.3,PO not found
+INV-102-5181,2026-10-14,V102,Front Range Fiber Co.,PO-26181,144ct Fiber Cable,10090,10090.0,1.32,1.32,13318.8,13318.8,13318.8,Duplicate invoice
+INV-107-5004,2026-09-26,V107,Clear Creek Restoration,PO-26004,Sod Restoration,2761,2761.0,3.01,3.01,8310.61,8310.61,8310.61,Duplicate invoice
+INV-106-5188,2026-05-05,V106,Platte Valley Traffic Control,PO-26188,Traffic Control Day,22,15.0,1154.0,1154.0,25388.0,17310.0,8078.0,Quantity mismatch
+INV-101-5433,2026-03-22,V101,Summit Conduit Supply,PO-29433,1.25in HDPE Conduit,5212,,1.18,,6150.16,,6150.16,PO not found
+INV-108-5396,2026-07-18,V108,Ridgeline Equipment Rental,PO-29396,Mini Excavator Rental,11,,482.79,,5310.69,,5310.69,PO not found
+INV-106-5068,2026-04-28,V106,Platte Valley Traffic Control,PO-26068,Traffic Control Day,4,4.0,1225.57,1225.57,4902.28,4902.28,4902.28,Duplicate invoice
+INV-108-5224,2026-06-04,V108,Ridgeline Equipment Rental,PO-26224,Mini Excavator Rental,10,10.0,488.6,488.6,4886.0,4886.0,4886.0,Duplicate invoice
+INV-108-5032,2026-05-27,V108,Ridgeline Equipment Rental,PO-29032,Mini Excavator Rental,10,,413.52,,4135.2,,4135.2,PO not found
+INV-102-5047,2026-04-06,V102,Front Range Fiber Co.,PO-26047,288ct Fiber Cable,5424,3616.0,2.28,2.28,12366.72,8244.48,4122.24,Quantity mismatch
+INV-103-5263,2026-09-08,V103,Peak Handhole & Vault,PO-26263,24x36 Vault,68,62.0,630.98,630.98,42906.64,39120.76,3785.88,Quantity mismatch
+INV-104-5212,2026-02-13,V104,Mile High Directional Drilling,PO-26212,Directional Bore,3225,3225.0,13.63,12.62,43956.75,40699.5,3257.25,Price mismatch
+INV-103-5201,2026-06-08,V103,Peak Handhole & Vault,PO-26201,17x30 Handhole,116,116.0,252.1,225.09,29243.6,26110.44,3133.16,Price mismatch
+INV-108-5375,2026-04-20,V108,Ridgeline Equipment Rental,PO-29375,Mini Excavator Rental,6,,479.65,,2877.9,,2877.9,PO not found
+INV-108-5183,2026-09-25,V108,Ridgeline Equipment Rental,PO-29183,Mini Excavator Rental,6,,426.17,,2557.02,,2557.02,PO not found
+INV-101-5072,2026-06-06,V101,Summit Conduit Supply,PO-26072,2in HDPE Conduit,10892,10892.0,1.8,1.61,19605.6,17536.12,2069.48,Price mismatch
+INV-101-5038,2026-08-07,V101,Summit Conduit Supply,PO-26038,2in HDPE Conduit,5701,4561.0,1.51,1.51,8608.51,6887.11,1721.4,Quantity mismatch
+INV-101-5369-A,2026-10-31,V101,Summit Conduit Supply,PO-26369,2in HDPE Conduit,924,924.0,1.77,1.77,1635.48,1635.48,1635.48,Duplicate invoice
+INV-103-5137,2026-08-17,V103,Peak Handhole & Vault,PO-26137,17x30 Handhole,73,73.0,263.81,244.27,19258.13,17831.71,1426.42,Price mismatch
+INV-107-5127,2026-02-27,V107,Clear Creek Restoration,PO-26127,Asphalt Patch,1826,1826.0,9.87,9.14,18022.62,16689.64,1332.98,Price mismatch
+INV-102-5393,2026-09-15,V102,Front Range Fiber Co.,PO-26393,288ct Fiber Cable,12308,11722.0,2.18,2.18,26831.44,25553.96,1277.48,Quantity mismatch
+INV-107-5231,2026-10-04,V107,Clear Creek Restoration,PO-26231,Sod Restoration,1859,1487.0,3.15,3.15,5855.85,4684.05,1171.8,Quantity mismatch
+INV-105-5368-A,2026-07-17,V105,Red Rocks Splicing Services,PO-26368,Fusion Splice,51,51.0,21.98,21.98,1120.98,1120.98,1120.98,Duplicate invoice
+INV-107-5374,2026-06-16,V107,Clear Creek Restoration,PO-29374,Sod Restoration,365,,2.81,,1025.65,,1025.65,PO not found
+INV-101-5431,2026-08-29,V101,Summit Conduit Supply,PO-26431,2in HDPE Conduit,9895,9895.0,1.83,1.74,18107.85,17217.3,890.55,Price mismatch
+INV-103-5449,2026-06-24,V103,Peak Handhole & Vault,PO-26449,17x30 Handhole,28,25.0,268.49,268.49,7517.72,6712.25,805.47,Quantity mismatch
+INV-105-5325,2026-10-08,V105,Red Rocks Splicing Services,PO-29325,Fusion Splice,35,,21.09,,738.15,,738.15,PO not found
+INV-102-5295,2026-03-29,V102,Front Range Fiber Co.,PO-26295,288ct Fiber Cable,5956,5956.0,2.57,2.45,15306.92,14592.2,714.72,Price mismatch
+INV-101-5450,2026-12-02,V101,Summit Conduit Supply,PO-26450,1.25in HDPE Conduit,6625,6023.0,1.13,1.13,7486.25,6805.99,680.26,Quantity mismatch
+INV-106-5321,2026-03-24,V106,Platte Valley Traffic Control,PO-26321,Traffic Control Day,11,11.0,1260.59,1200.56,13866.49,13206.16,660.33,Price mismatch
+INV-101-5355,2026-08-28,V101,Summit Conduit Supply,PO-26355,2in HDPE Conduit,6855,6529.0,1.62,1.62,11105.1,10576.98,528.12,Quantity mismatch
+INV-102-5406,2026-08-14,V102,Front Range Fiber Co.,PO-26406,Drop Cable 2ct,8115,6492.0,0.32,0.32,2596.8,2077.44,519.36,Quantity mismatch
+INV-108-5142,2026-03-24,V108,Ridgeline Equipment Rental,PO-26142,Mini Excavator Rental,9,8.0,496.3,496.3,4466.7,3970.4,496.3,Quantity mismatch
+INV-105-5254-A,2026-10-03,V105,Red Rocks Splicing Services,PO-26254,Fusion Splice,19,19.0,25.46,25.46,483.74,483.74,483.74,Duplicate invoice
+INV-101-5164,2026-06-14,V101,Summit Conduit Supply,PO-26164,2in HDPE Conduit,9643,9643.0,1.83,1.78,17646.69,17164.54,482.15,Price mismatch
+INV-107-5206,2026-04-04,V107,Clear Creek Restoration,PO-26206,Sod Restoration,862,690.0,2.63,2.63,2267.06,1814.7,452.36,Quantity mismatch
+INV-102-5389,2026-07-13,V102,Front Range Fiber Co.,PO-26389,144ct Fiber Cable,11292,11292.0,1.45,1.41,16373.4,15921.72,451.68,Price mismatch
+INV-102-5364,2026-09-21,V102,Front Range Fiber Co.,PO-26364,144ct Fiber Cable,10454,10454.0,1.48,1.44,15471.92,15053.76,418.16,Price mismatch
+INV-105-5324,2026-09-19,V105,Red Rocks Splicing Services,PO-26324,Splice Closure,43,41.0,200.19,200.19,8608.17,8207.79,400.38,Quantity mismatch
+INV-103-5126,2026-08-14,V103,Peak Handhole & Vault,PO-26126,17x30 Handhole,48,48.0,279.03,270.9,13393.44,13003.2,390.24,Price mismatch
+INV-101-5323,2026-05-22,V101,Summit Conduit Supply,PO-26323,1.25in HDPE Conduit,7231,7231.0,1.03,0.98,7447.93,7086.38,361.55,Price mismatch
+INV-102-5232,2026-08-22,V102,Front Range Fiber Co.,PO-26232,144ct Fiber Cable,4406,4196.0,1.53,1.53,6741.18,6419.88,321.3,Quantity mismatch
+INV-107-5424,2026-11-20,V107,Clear Creek Restoration,PO-26424,Sod Restoration,665,665.0,3.1,2.77,2061.5,1842.05,219.45,Price mismatch
+INV-102-5192,2026-04-12,V102,Front Range Fiber Co.,PO-26192,288ct Fiber Cable,2358,2358.0,2.29,2.22,5399.82,5234.76,165.06,Price mismatch
+INV-107-5074,2026-09-24,V107,Clear Creek Restoration,PO-26074,Sod Restoration,1909,1909.0,2.9,2.82,5536.1,5383.38,152.72,Price mismatch
+INV-105-5479,2026-05-29,V105,Red Rocks Splicing Services,PO-26479,Fusion Splice,56,53.0,26.23,26.23,1468.88,1390.19,78.69,Quantity mismatch
+INV-108-5250,2026-11-07,V108,Ridgeline Equipment Rental,PO-26250,Mini Excavator Rental,5,5.0,533.8,518.25,2669.0,2591.25,77.75,Price mismatch
+INV-102-5346,2026-02-19,V102,Front Range Fiber Co.,PO-26346,Drop Cable 2ct,766,766.0,0.3,0.27,229.8,206.82,22.98,Price mismatch
+INV-103-5444,2026-02-19,V105,Red Rocks Splicing Services,PO-26444,24x36 Vault,117,117.0,622.39,622.39,72819.63,72819.63,0.0,Vendor mismatch
+INV-106-5167,2026-03-08,V102,Front Range Fiber Co.,PO-26167,Traffic Control Day,7,7.0,955.86,955.86,6691.02,6691.02,0.0,Vendor mismatch
+INV-107-5297,2026-05-21,V105,Red Rocks Splicing Services,PO-26297,Sod Restoration,2743,2743.0,3.16,3.16,8667.88,8667.88,0.0,Vendor mismatch
+INV-103-5249,2026-02-04,V106,Platte Valley Traffic Control,PO-26249,17x30 Handhole,104,104.0,221.8,221.8,23067.2,23067.2,0.0,Vendor mismatch
+INV-108-5486,2026-08-01,V102,Front Range Fiber Co.,PO-26486,Mini Excavator Rental,19,19.0,424.65,424.65,8068.35,8068.35,0.0,Vendor mismatch
+INV-102-5001,2026-11-03,V107,Clear Creek Restoration,PO-26001,288ct Fiber Cable,2786,2786.0,2.42,2.42,6742.12,6742.12,0.0,Vendor mismatch

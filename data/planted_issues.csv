@@ -1,0 +1,93 @@
+Invoice_Number,Planted_Issue,Note,PO_Number
+INV-107-5127,Price mismatch,unit price raised 8%,
+INV-107-5074,Price mismatch,unit price raised 3%,
+INV-102-5364,Price mismatch,unit price raised 3%,
+INV-101-5164,Price mismatch,unit price raised 3%,
+INV-107-5424,Price mismatch,unit price raised 12%,
+INV-103-5126,Price mismatch,unit price raised 3%,
+INV-102-5389,Price mismatch,unit price raised 3%,
+INV-101-5431,Price mismatch,unit price raised 5%,
+INV-102-5346,Price mismatch,unit price raised 12%,
+INV-103-5201,Price mismatch,unit price raised 12%,
+INV-108-5250,Price mismatch,unit price raised 3%,
+INV-101-5072,Price mismatch,unit price raised 12%,
+INV-102-5295,Price mismatch,unit price raised 5%,
+INV-101-5323,Price mismatch,unit price raised 5%,
+INV-103-5137,Price mismatch,unit price raised 8%,
+INV-106-5321,Price mismatch,unit price raised 5%,
+INV-104-5212,Price mismatch,unit price raised 8%,
+INV-102-5192,Price mismatch,unit price raised 3%,
+INV-107-5231,Quantity mismatch,quantity raised 25%,
+INV-101-5038,Quantity mismatch,quantity raised 25%,
+INV-105-5324,Quantity mismatch,quantity raised 5%,
+INV-102-5406,Quantity mismatch,quantity raised 25%,
+INV-101-5450,Quantity mismatch,quantity raised 10%,
+INV-102-5393,Quantity mismatch,quantity raised 5%,
+INV-102-5047,Quantity mismatch,quantity raised 50%,
+INV-107-5206,Quantity mismatch,quantity raised 25%,
+INV-103-5263,Quantity mismatch,quantity raised 10%,
+INV-103-5383,Quantity mismatch,quantity raised 50%,
+INV-108-5142,Quantity mismatch,quantity raised 5%,
+INV-101-5355,Quantity mismatch,quantity raised 5%,
+INV-105-5479,Quantity mismatch,quantity raised 5%,
+INV-103-5449,Quantity mismatch,quantity raised 10%,
+INV-106-5188,Quantity mismatch,quantity raised 50%,
+INV-102-5232,Quantity mismatch,quantity raised 5%,
+INV-108-5486,Vendor mismatch,billed by a vendor not on the PO,
+INV-103-5249,Vendor mismatch,billed by a vendor not on the PO,
+INV-106-5167,Vendor mismatch,billed by a vendor not on the PO,
+INV-107-5297,Vendor mismatch,billed by a vendor not on the PO,
+INV-102-5001,Vendor mismatch,billed by a vendor not on the PO,
+INV-103-5444,Vendor mismatch,billed by a vendor not on the PO,
+INV-108-5396,PO not found,PO number does not exist,
+INV-101-5433,PO not found,PO number does not exist,
+INV-108-5375,PO not found,PO number does not exist,
+INV-107-5374,PO not found,PO number does not exist,
+INV-102-5497,PO not found,PO number does not exist,
+INV-104-5234,PO not found,PO number does not exist,
+INV-105-5325,PO not found,PO number does not exist,
+INV-102-5340,PO not found,PO number does not exist,
+INV-103-5357,PO not found,PO number does not exist,
+INV-108-5183,PO not found,PO number does not exist,
+INV-102-5435,PO not found,PO number does not exist,
+INV-108-5032,PO not found,PO number does not exist,
+INV-107-5004,Duplicate invoice,exact duplicate (same invoice number),
+INV-101-5369-A,Duplicate invoice,"re-keyed duplicate (same PO, qty, price; number has suffix)",
+INV-102-5181,Duplicate invoice,exact duplicate (same invoice number),
+INV-104-5434-A,Duplicate invoice,"re-keyed duplicate (same PO, qty, price; number has suffix)",
+INV-102-5061,Duplicate invoice,exact duplicate (same invoice number),
+INV-104-5457-A,Duplicate invoice,"re-keyed duplicate (same PO, qty, price; number has suffix)",
+INV-108-5224,Duplicate invoice,exact duplicate (same invoice number),
+INV-105-5368-A,Duplicate invoice,"re-keyed duplicate (same PO, qty, price; number has suffix)",
+INV-106-5068,Duplicate invoice,exact duplicate (same invoice number),
+INV-105-5254-A,Duplicate invoice,"re-keyed duplicate (same PO, qty, price; number has suffix)",
+,PO not yet invoiced,no invoice received,PO-26032
+,PO not yet invoiced,no invoice received,PO-26066
+,PO not yet invoiced,no invoice received,PO-26108
+,PO not yet invoiced,no invoice received,PO-26111
+,PO not yet invoiced,no invoice received,PO-26145
+,PO not yet invoiced,no invoice received,PO-26165
+,PO not yet invoiced,no invoice received,PO-26172
+,PO not yet invoiced,no invoice received,PO-26183
+,PO not yet invoiced,no invoice received,PO-26203
+,PO not yet invoiced,no invoice received,PO-26219
+,PO not yet invoiced,no invoice received,PO-26234
+,PO not yet invoiced,no invoice received,PO-26248
+,PO not yet invoiced,no invoice received,PO-26253
+,PO not yet invoiced,no invoice received,PO-26273
+,PO not yet invoiced,no invoice received,PO-26280
+,PO not yet invoiced,no invoice received,PO-26289
+,PO not yet invoiced,no invoice received,PO-26325
+,PO not yet invoiced,no invoice received,PO-26340
+,PO not yet invoiced,no invoice received,PO-26357
+,PO not yet invoiced,no invoice received,PO-26374
+,PO not yet invoiced,no invoice received,PO-26375
+,PO not yet invoiced,no invoice received,PO-26396
+,PO not yet invoiced,no invoice received,PO-26403
+,PO not yet invoiced,no invoice received,PO-26407
+,PO not yet invoiced,no invoice received,PO-26422
+,PO not yet invoiced,no invoice received,PO-26433
+,PO not yet invoiced,no invoice received,PO-26435
+,PO not yet invoiced,no invoice received,PO-26436
+,PO not yet invoiced,no invoice received,PO-26495
+,PO not yet invoiced,no invoice received,PO-26497

@@ -1,0 +1,5 @@
+Planted invoice issues: 62
+Caught by the checks:   62
+Missed:                 0 []
+Flagged but not planted:0 []
+Open POs found: 30 of 30 planted
